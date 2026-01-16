@@ -30,4 +30,5 @@ st.line_chart(chart_data)
 # Botón de acción
 if st.button('¡Haz clic para celebrar!'):
     st.balloons()
+
     st.success("¡Despliegue exitoso!")
